@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>TorreBackup – Privacy Policy / Datenschutzerklärung</title>
+  <meta name="description" content="Datenschutzerklärung und Google-API-Hinweise für TorreBackup – Open Source macOS Backup-App ohne Telemetrie.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f5f7fb;
+      --card: #ffffff;
+      --text: #151922;
+      --muted: #556070;
+      --border: #e2e7f0;
+      --blue: #0b5fd0;
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1118;
+        --bg-alt: #131924;
+        --card: #161d29;
+        --text: #f0f4fa;
+        --muted: #9aa6b8;
+        --border: #253042;
+        --blue: #3b82f6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); }
+    .brand img { width: 32px; height: 32px; border-radius: 7px; }
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 500; }
+    .lang-switch {
+      display: inline-flex; background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: 999px; padding: 2px; gap: 2px;
+    }
+    .lang-switch button {
+      border: 0; background: transparent; color: var(--muted); font-size: 12px; font-weight: 600;
+      padding: 4px 10px; border-radius: 999px; cursor: pointer;
+    }
+    .lang-switch button.active { background: var(--blue); color: #fff; }
+    main { padding: 48px 0 64px; }
+    h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 32px 0 10px; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 14px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px 24px; margin: 20px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em; background: var(--bg-alt); padding: 2px 6px; border-radius: 6px;
+    }
+    footer { border-top: 1px solid var(--border); padding: 24px 0 40px; font-size: 13px; color: var(--muted); }
+    html[lang="de"] [data-lang]:not([data-lang="de"]) { display: none; }
+    html[lang="en"] [data-lang]:not([data-lang="en"]) { display: none; }
+    html[lang="it"] [data-lang]:not([data-lang="it"]) { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">
+        <img src="./img/app-icon.png" alt="TorreBackup">
+        <span>TorreBackup</span>
+      </a>
+      <div class="nav-links">
+        <a href="./"><span data-lang="de">Startseite</span><span data-lang="en">Home</span><span data-lang="it">Home</span></a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="de" class="active">DE</button>
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>
+      <span data-lang="de">Datenschutzerklärung</span>
+      <span data-lang="en">Privacy Policy</span>
+      <span data-lang="it">Informativa sulla privacy</span>
+    </h1>
+    <p class="muted">
+      <span data-lang="de">Stand: 14. Dezember 2026 · Kurzfassung: TorreBackup sendet nichts an den Entwickler und nichts an Dritte.</span>
+      <span data-lang="en">Effective: December 14, 2026 · Summary: TorreBackup sends nothing to the developer and nothing to third parties.</span>
+      <span data-lang="it">Aggiornato al 14 dicembre 2026 · In breve: TorreBackup non invia nulla allo sviluppatore né a terze parti.</span>
+    </p>
+
+    <div class="card">
+      <strong>
+        <span data-lang="de">Keine Telemetrie · Keine Konten · Keine Cookies</span>
+        <span data-lang="en">No telemetry · No accounts · No cookies</span>
+        <span data-lang="it">Nessuna telemetria · Nessun account · Nessun cookie</span>
+      </strong>
+      <p style="margin-bottom:0">
+        <span data-lang="de">TorreBackup läuft lokal auf deinem Mac. Es gibt keine Nutzungsstatistiken, keine Absturzberichte nach außen, keine Werbung und keine Server des Entwicklers. Diese Website verwendet ebenfalls keine Tracker, Analyse-Skripte oder Cookies.</span>
+        <span data-lang="en">TorreBackup runs locally on your Mac. There are no usage analytics, no crash reports sent externally, no ads, and no developer-operated servers. This website also uses no trackers, analytics scripts, or cookies.</span>
+        <span data-lang="it">TorreBackup funziona localmente sul tuo Mac. Non ci sono statistiche di utilizzo, segnalazioni di arresto verso l’esterno, pubblicità o server dello sviluppatore. Anche questo sito non usa tracker, analisi né cookie.</span>
+      </p>
+    </div>
+
+    <h2><span data-lang="de">1. Welche Daten lokal verarbeitet werden</span><span data-lang="en">1. Data processed locally</span><span data-lang="it">1. Dati elaborati localmente</span></h2>
+    <ul>
+      <li>
+        <span data-lang="de"><strong>Sicherungsdaten:</strong> Alle ausgewählten Dateien werden lokal mit <code>restic</code> clientseitig verschlüsselt und ausschließlich an das von dir gewählte Sicherungsziel übertragen (z. B. eigener Server, NAS, Hetzner Storage Box, S3, lokaler Ordner, Google Drive oder Microsoft OneDrive).</span>
+        <span data-lang="en"><strong>Backup data:</strong> Selected files are encrypted client-side with <code>restic</code> and transmitted exclusively to the backup target you configure (e.g., your own server, NAS, Hetzner Storage Box, S3, local folder, Google Drive, or Microsoft OneDrive).</span>
+        <span data-lang="it"><strong>Dati di backup:</strong> I file selezionati vengono cifrati lato client con <code>restic</code> e inviati esclusivamente alla destinazione scelta (server, NAS, Hetzner Storage Box, S3, cartella locale, Google Drive o Microsoft OneDrive).</span>
+      </li>
+      <li>
+        <span data-lang="de"><strong>Zugangsdaten &amp; Schlüssel:</strong> Backup-Passwörter und Server-Zugangsdaten bleiben im macOS-Schlüsselbund deines Rechners. Einstellungen und lokale Protokolle liegen unter <code>~/Library/Application Support/TorreBackup</code>.</span>
+        <span data-lang="en"><strong>Credentials &amp; keys:</strong> Backup passwords and server credentials stay in your Mac’s Keychain. Settings and local logs are stored under <code>~/Library/Application Support/TorreBackup</code>.</span>
+        <span data-lang="it"><strong>Credenziali e chiavi:</strong> Password di backup e credenziali restano nel Portachiavi di macOS. Impostazioni e log locali si trovano in <code>~/Library/Application Support/TorreBackup</code>.</span>
+      </li>
+      <li>
+        <span data-lang="de"><strong>Einfach-Modus (Admin-Kit-Einladungen):</strong> Bei Einladungen auf einen vom Team-Admin betriebenen Server wird diesem Server ein zweiter Bereinigungsschlüssel übergeben, damit alte Sicherungsstände automatisch gelöscht werden können. Der Betreiber dieses Servers könnte Sicherungen damit technisch lesen; die App weist bei der Einrichtung ausdrücklich darauf hin.</span>
+        <span data-lang="en"><strong>Simple Mode (Admin-Kit invitations):</strong> When joining an admin-managed server via an invitation link, a second pruning key is shared with that server so it can clean up old snapshots automatically. That server operator could technically read backed-up files; the app clearly discloses this during setup.</span>
+        <span data-lang="it"><strong>Modalità Semplice (inviti Admin-Kit):</strong> Con un link di invito su server gestito, una seconda chiave di pulizia viene affidata a quel server per eliminare i vecchi snapshot; l’operatore del server può tecnicamente leggere i file salvati, come indicato chiaramente in configurazione.</span>
+      </li>
+    </ul>
+
+    <h2><span data-lang="de">2. Google Drive &amp; Microsoft OneDrive (OAuth-Hinweis)</span><span data-lang="en">2. Google Drive &amp; Microsoft OneDrive (OAuth disclosure)</span><span data-lang="it">2. Google Drive e Microsoft OneDrive (informativa OAuth)</span></h2>
+    <ul>
+      <li>
+        <span data-lang="de"><strong>Eingeschränkter Zugriff (<code>drive.file</code>):</strong> Wenn du Google Drive als Sicherungsziel verbindest, fordert TorreBackup ausschließlich den Scope <code>https://www.googleapis.com/auth/drive.file</code> an. Die App hat damit nur Zugriff auf Backup-Ordner und -Dateien, die von TorreBackup selbst angelegt wurden – nicht auf deine übrigen Dateien in Google Drive.</span>
+        <span data-lang="en"><strong>Scoped access (<code>drive.file</code>):</strong> When connecting Google Drive as a backup destination, TorreBackup requests only the <code>https://www.googleapis.com/auth/drive.file</code> scope. The app can access only backup folders and files created by TorreBackup itself, never your other Google Drive files.</span>
+        <span data-lang="it"><strong>Accesso limitato (<code>drive.file</code>):</strong> Quando colleghi Google Drive, TorreBackup richiede solo lo scope <code>https://www.googleapis.com/auth/drive.file</code>, accedendo esclusivamente alle cartelle e ai file creati da TorreBackup stesso.</span>
+      </li>
+      <li>
+        <span data-lang="de"><strong>Keine Weitergabe an Dritte:</strong> OAuth-Zugriffstoken werden ausschließlich lokal auf deinem Mac gespeichert, um über <code>rclone</code> deine verschlüsselten <code>restic</code>-Datenblöcke hochzuladen und wiederherzustellen. Es erfolgt keine Übermittlung an den Entwickler oder an Werbe-/Analysedienste.</span>
+        <span data-lang="en"><strong>No third-party sharing:</strong> OAuth tokens are stored solely locally on your Mac so <code>rclone</code> can upload and restore your encrypted <code>restic</code> blocks. No tokens or Google user data are ever sent to the developer or any third party.</span>
+        <span data-lang="it"><strong>Nessuna condivisione con terzi:</strong> I token OAuth restano esclusivamente sul tuo Mac per consentire a <code>rclone</code> di caricare e ripristinare i blocchi cifrati <code>restic</code>.</span>
+      </li>
+      <li>
+        <span data-lang="de"><strong>Google API Services User Data Policy:</strong> Die Verwendung von Informationen aus Google-APIs durch TorreBackup entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (<em>Limited Use</em>).</span>
+        <span data-lang="en"><strong>Google API Services User Data Policy:</strong> TorreBackup’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</span>
+        <span data-lang="it"><strong>Google API Services User Data Policy:</strong> L’uso delle informazioni ricevute dalle API di Google è conforme alla <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, inclusi i requisiti di utilizzo limitato (<em>Limited Use</em>).</span>
+      </li>
+    </ul>
+
+    <h2><span data-lang="de">3. Kontakt &amp; Löschung</span><span data-lang="en">3. Contact &amp; deletion</span><span data-lang="it">3. Contatti e cancellazione</span></h2>
+    <p>
+      <span data-lang="de">Verantwortlich: Mathias Wittchen · Projekt-Repository: <a href="https://github.com/grrrrrrrrrrrrrrrrr/TorreBackup" rel="noopener">github.com/grrrrrrrrrrrrrrrrr/TorreBackup</a>. Du kannst die App sowie lokale Konfigurationen jederzeit vollständig von deinem Mac entfernen und erteilte Cloud-Freigaben jederzeit in deinem Google- oder Microsoft-Konto widerrufen.</span>
+      <span data-lang="en">Maintainer: Mathias Wittchen · Repository: <a href="https://github.com/grrrrrrrrrrrrrrrrr/TorreBackup" rel="noopener">github.com/grrrrrrrrrrrrrrrrr/TorreBackup</a>. You can delete local app data from your Mac at any time and revoke cloud OAuth access anytime in your Google or Microsoft account settings.</span>
+      <span data-lang="it">Responsabile: Mathias Wittchen · Repository: <a href="https://github.com/grrrrrrrrrrrrrrrrr/TorreBackup" rel="noopener">github.com/grrrrrrrrrrrrrrrrr/TorreBackup</a>. Puoi rimuovere in qualsiasi momento l’app e i dati locali dal Mac e revocare l’accesso OAuth dalle impostazioni del tuo account Google o Microsoft.</span>
+    </p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>TorreBackup</strong> · GPL-3.0 · <a href="./">← <span data-lang="de">Zurück zur Startseite</span><span data-lang="en">Back to home</span><span data-lang="it">Torna alla home</span></a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll("[data-set-lang]");
+      function setLang(l) {
+        if (!["de", "en", "it"].includes(l)) l = "de";
+        html.lang = l;
+        btns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-set-lang") === l); });
+      }
+      var navLang = (navigator.language || "de").slice(0, 2).toLowerCase();
+      if (["de", "en", "it"].includes(navLang)) setLang(navLang);
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () { setLang(b.getAttribute("data-set-lang")); });
+      });
+    })();
+  </script>
+</body>
+</html>
