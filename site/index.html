@@ -611,6 +611,19 @@
       var galleryImg = document.getElementById("gallery-img");
       var galleryCap = document.getElementById("gallery-cap");
 
+      /* Beispielbilder je Sprache: name.png (DE), name-en.png, name-it.png */
+      var heroImg = document.querySelector(".hero-shot img");
+      function localizeShots() {
+        var l = html.lang || "de";
+        var sfx = (l === "en" || l === "it") ? "-" + l : "";
+        [heroImg, galleryImg].forEach(function (img) {
+          if (!img) return;
+          var src = img.getAttribute("src") || "";
+          var next = src.replace(/-(en|it)(\.(png|gif))$/, "$2").replace(/(\.(png|gif))$/, sfx + "$1");
+          if (next !== src) img.setAttribute("src", next);
+        });
+      }
+
       function updateCaption() {
         var active = document.querySelector(".tab-btn.active");
         if (!active) return;
@@ -623,6 +636,7 @@
         html.lang = l;
         langBtns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-set-lang") === l); });
         updateCaption();
+        localizeShots();
       }
 
       var navLang = (navigator.language || "de").slice(0, 2).toLowerCase();
@@ -637,6 +651,7 @@
           tabBtns.forEach(function (x) { x.classList.remove("active"); });
           b.classList.add("active");
           galleryImg.src = b.getAttribute("data-shot");
+          localizeShots();
           updateCaption();
         });
       });
