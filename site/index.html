@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="google-site-verification" content="Zoqdse9KgJ6BO7b35drexBjFfFtObeA8jDvLidT8Vhk">
@@ -228,8 +228,8 @@
         <a href="#faq">FAQ</a>
       </nav>
       <div class="lang-switch" role="group" aria-label="Language">
-        <button type="button" class="active" data-set-lang="de">DE</button>
-        <button type="button" data-set-lang="en">EN</button>
+        <button type="button" data-set-lang="de">DE</button>
+        <button type="button" class="active" data-set-lang="en">EN</button>
         <button type="button" data-set-lang="it">IT</button>
       </div>
     </div>
@@ -615,7 +615,7 @@
       /* Beispielbilder je Sprache: name.png (DE), name-en.png, name-it.png */
       var heroImg = document.querySelector(".hero-shot img");
       function localizeShots() {
-        var l = html.lang || "de";
+        var l = html.lang || "en";
         var sfx = (l === "en" || l === "it") ? "-" + l : "";
         [heroImg, galleryImg].forEach(function (img) {
           if (!img) return;
@@ -628,20 +628,19 @@
       function updateCaption() {
         var active = document.querySelector(".tab-btn.active");
         if (!active) return;
-        var l = html.lang || "de";
+        var l = html.lang || "en";
         galleryCap.textContent = active.getAttribute("data-cap-" + l) || active.getAttribute("data-cap-de");
       }
 
       function setLang(l) {
-        if (!["de", "en", "it"].includes(l)) l = "de";
+        if (!["de", "en", "it"].includes(l)) l = "en";
         html.lang = l;
         langBtns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-set-lang") === l); });
         updateCaption();
         localizeShots();
       }
 
-      var navLang = (navigator.language || "de").slice(0, 2).toLowerCase();
-      if (["de", "en", "it"].includes(navLang)) setLang(navLang);
+      setLang("en");
 
       langBtns.forEach(function (b) {
         b.addEventListener("click", function () { setLang(b.getAttribute("data-set-lang")); });
