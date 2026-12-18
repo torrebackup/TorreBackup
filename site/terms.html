@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>TorreBackup – Terms of Service / Nutzungsbedingungen</title>
+  <meta name="description" content="Nutzungsbedingungen für TorreBackup – Open Source macOS Backup-App ohne Telemetrie.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f5f7fb;
+      --card: #ffffff;
+      --text: #151922;
+      --muted: #556070;
+      --border: #e2e7f0;
+      --blue: #0b5fd0;
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1118;
+        --bg-alt: #131924;
+        --card: #161d29;
+        --text: #f0f4fa;
+        --muted: #9aa6b8;
+        --border: #253042;
+        --blue: #3b82f6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); }
+    .brand img { width: 32px; height: 32px; border-radius: 7px; }
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 500; }
+    .lang-switch {
+      display: inline-flex; background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: 999px; padding: 2px; gap: 2px;
+    }
+    .lang-switch button {
+      border: 0; background: transparent; color: var(--muted); font-size: 12px; font-weight: 600;
+      padding: 4px 10px; border-radius: 999px; cursor: pointer;
+    }
+    .lang-switch button.active { background: var(--blue); color: #fff; }
+    main { padding: 48px 0 64px; }
+    h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 32px 0 10px; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 14px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px 24px; margin: 20px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em; background: var(--bg-alt); padding: 2px 6px; border-radius: 6px;
+    }
+    footer { border-top: 1px solid var(--border); padding: 24px 0 40px; font-size: 13px; color: var(--muted); }
+    html[lang="de"] [data-lang]:not([data-lang="de"]) { display: none; }
+    html[lang="en"] [data-lang]:not([data-lang="en"]) { display: none; }
+    html[lang="it"] [data-lang]:not([data-lang="it"]) { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">
+        <img src="./img/app-icon.png" alt="TorreBackup">
+        <span>TorreBackup</span>
+      </a>
+      <div class="nav-links">
+        <a href="./"><span data-lang="de">Startseite</span><span data-lang="en">Home</span><span data-lang="it">Home</span></a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="de" class="active">DE</button>
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="it">IT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>
+      <span data-lang="de">Nutzungsbedingungen</span>
+        <span data-lang="en">Terms of Service</span>
+        <span data-lang="it">Termini di servizio</span>
+    </h1>
+    <p class="muted">
+      <span data-lang="de">Stand: 18. Dezember 2026 · Kurzfassung: freie Software unter GPL-3.0, ohne Gewährleistung – bewahre dein Backup-Passwort sicher auf.</span>
+        <span data-lang="en">Effective: December 18, 2026 · Summary: free software under GPL-3.0, no warranty – keep your backup password safe.</span>
+        <span data-lang="it">Aggiornato al 18 dicembre 2026 · In breve: software libero GPL-3.0, senza garanzia – custodisci la password di backup.</span>
+    </p>
+    <h2><span data-lang="de">1. Geltungsbereich</span>
+        <span data-lang="en">1. Scope</span>
+        <span data-lang="it">1. Ambito</span></h2>
+    <p>
+      <span data-lang="de">Diese Bedingungen gelten für die Open-Source-App TorreBackup (macOS-Sicherungsprogramm) und diese Website. Mit der Nutzung der App erklärst du dich damit einverstanden.</span>
+        <span data-lang="en">These terms apply to the open-source app TorreBackup (a macOS backup tool) and to this website. By using the app you agree to them.</span>
+        <span data-lang="it">Questi termini si applicano all’app open source TorreBackup (programma di backup per macOS) e a questo sito. Usando l’app li accetti.</span>
+    </p>
+    <h2><span data-lang="de">2. Lizenz</span>
+        <span data-lang="en">2. License</span>
+        <span data-lang="it">2. Licenza</span></h2>
+    <p>
+      <span data-lang="de">TorreBackup steht unter der <strong>GNU General Public License v3.0</strong> (GPL-3.0-only). Du darfst die Software nach deren Bedingungen nutzen, untersuchen, ändern und weitergeben. Kommerzielle Lizenzen sind auf Anfrage möglich.</span>
+        <span data-lang="en">TorreBackup is licensed under the <strong>GNU General Public License v3.0</strong> (GPL-3.0-only). You may use, study, modify and share the software under that license. Commercial licenses are available on request.</span>
+        <span data-lang="it">TorreBackup è distribuito con licenza <strong>GNU General Public License v3.0</strong> (GPL-3.0-only). Puoi usare, studiare, modificare e condividere il software secondo tale licenza. Licenze commerciali disponibili su richiesta.</span>
+    </p>
+    <h2><span data-lang="de">3. Deine Verantwortung</span>
+        <span data-lang="en">3. Your responsibilities</span>
+        <span data-lang="it">3. Le tue responsabilità</span></h2>
+    <p>
+      <span data-lang="de">Du wählst selbst, was gesichert wird und wohin. Du bist dafür verantwortlich, dein Backup-Passwort und das Wiederherstellungsblatt sicher aufzubewahren: Ohne sie sind verschlüsselte Sicherungen nicht wiederherstellbar, und der Entwickler kann sie nicht wiederherstellen. Prüfe regelmäßig, dass sich deine Sicherungen zurückspielen lassen. Nutze die App nur für Daten, die du sichern darfst, und halte dich an die Bedingungen deiner Sicherungsziele (z. B. Google Drive oder Microsoft OneDrive).</span>
+        <span data-lang="en">You decide what is backed up and where. You are responsible for keeping your backup password and recovery sheet safe: without them, encrypted backups cannot be restored, and the developer cannot recover them. Check regularly that your backups can be restored. Use the app only for data you are allowed to back up, and follow the terms of your backup destinations (e.g. Google Drive or Microsoft OneDrive).</span>
+        <span data-lang="it">Scegli tu cosa salvare e dove. Sei responsabile della custodia della password di backup e del foglio di ripristino: senza di essi i backup cifrati non sono recuperabili e lo sviluppatore non può ripristinarli. Verifica regolarmente che i backup siano ripristinabili. Usa l’app solo per dati che puoi salvare e rispetta i termini delle destinazioni di backup (es. Google Drive o Microsoft OneDrive).</span>
+    </p>
+    <h2><span data-lang="de">4. Keine Gewährleistung, Haftung</span>
+        <span data-lang="en">4. No warranty, liability</span>
+        <span data-lang="it">4. Nessuna garanzia, responsabilità</span></h2>
+    <p>
+      <span data-lang="de">TorreBackup wird „wie besehen“ und ohne Gewährleistung bereitgestellt, soweit gesetzlich zulässig. Trotz Sorgfalt kann kein Backup-Programm Datenverlust ausschließen. Die Haftung des Entwicklers ist auf Vorsatz und grobe Fahrlässigkeit beschränkt; zwingende gesetzliche Haftung (z. B. bei Verletzung von Leben, Körper, Gesundheit) bleibt unberührt.</span>
+        <span data-lang="en">To the extent permitted by law, TorreBackup is provided “as is”, without warranty. Despite care, no backup program can rule out data loss. The developer’s liability is limited to intent and gross negligence; mandatory statutory liability (e.g. for injury to life, body or health) remains unaffected.</span>
+        <span data-lang="it">Nei limiti consentiti dalla legge, TorreBackup è fornito «così com’è», senza garanzie. Nessun programma di backup può escludere del tutto la perdita di dati. La responsabilità dello sviluppatore è limitata a dolo e colpa grave; resta ferma la responsabilità inderogabile di legge.</span>
+    </p>
+    <h2><span data-lang="de">5. Drittanbieter-Dienste</span>
+        <span data-lang="en">5. Third-party services</span>
+        <span data-lang="it">5. Servizi di terzi</span></h2>
+    <p>
+      <span data-lang="de">Cloud-Ziele (Google Drive, Microsoft OneDrive, Dropbox u. a.) werden von deren Anbietern betrieben. TorreBackup steht in keiner offiziellen Verbindung zu ihnen. Für deren Verfügbarkeit, Kosten und Bedingungen sind allein die Anbieter verantwortlich. Zugriffe kannst du jederzeit in deinem Konto widerrufen. Wie Daten verarbeitet werden, steht in der <a href="./privacy.html">Datenschutzerklärung</a>.</span>
+        <span data-lang="en">Cloud destinations (Google Drive, Microsoft OneDrive, Dropbox and others) are operated by their providers. TorreBackup is not officially affiliated with them. Availability, costs and terms are the providers’ sole responsibility. You can revoke access in your account at any time. How data is handled is described in the <a href="./privacy.html">Privacy Policy</a>.</span>
+        <span data-lang="it">Le destinazioni cloud (Google Drive, Microsoft OneDrive, Dropbox e altre) sono gestite dai rispettivi fornitori. TorreBackup non ha alcun legame ufficiale con loro. Disponibilità, costi e condizioni sono di loro esclusiva responsabilità. Puoi revocare l’accesso dal tuo account in qualsiasi momento. Il trattamento dei dati è descritto nell’<a href="./privacy.html">Informativa sulla privacy</a>.</span>
+    </p>
+    <h2><span data-lang="de">6. Änderungen und Kontakt</span>
+        <span data-lang="en">6. Changes and contact</span>
+        <span data-lang="it">6. Modifiche e contatti</span></h2>
+    <p>
+      <span data-lang="de">Diese Bedingungen können geändert werden; maßgeblich ist die jeweils hier veröffentlichte Fassung. Anwendbar ist deutsches Recht, soweit dem keine zwingenden Verbraucherschutzvorschriften entgegenstehen. Verantwortlich: Mathias Wittchen · <a href="https://github.com/torrebackup/TorreBackup" rel="noopener">github.com/torrebackup/TorreBackup</a>.</span>
+        <span data-lang="en">These terms may change; the version published here applies. German law applies unless mandatory consumer protection rules provide otherwise. Maintainer: Mathias Wittchen · <a href="https://github.com/torrebackup/TorreBackup" rel="noopener">github.com/torrebackup/TorreBackup</a>.</span>
+        <span data-lang="it">Questi termini possono cambiare; fa fede la versione qui pubblicata. Si applica il diritto tedesco, salvo norme inderogabili a tutela dei consumatori. Responsabile: Mathias Wittchen · <a href="https://github.com/torrebackup/TorreBackup" rel="noopener">github.com/torrebackup/TorreBackup</a>.</span>
+    </p>
+  </main>
+  <footer>
+    <div class="wrap">
+      <strong>TorreBackup</strong> · GPL-3.0 · <a href="./">← <span data-lang="de">Zurück zur Startseite</span><span data-lang="en">Back to home</span><span data-lang="it">Torna alla home</span></a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll("[data-set-lang]");
+      function setLang(l) {
+        if (!["de", "en", "it"].includes(l)) l = "de";
+        html.lang = l;
+        btns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-set-lang") === l); });
+      }
+      var navLang = (navigator.language || "de").slice(0, 2).toLowerCase();
+      if (["de", "en", "it"].includes(navLang)) setLang(navLang);
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () { setLang(b.getAttribute("data-set-lang")); });
+      });
+    })();
+  </script>
+</body>
+</html>
